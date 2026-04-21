@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Memory Inspector</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="inspector-container">
+    <header class="top-bar glass">
+      <h1>Memory Inspector</h1>
+      <div class="controls">
+        <label for="inspectorUserId">User ID:</label>
+        <input id="inspectorUserId" value="demo-user-1" />
+        <button id="refreshBtn">Refresh</button>
+        <a href="index.html" class="link-btn">Back to Chat</a>
+      </div>
+    </header>
+
+    <section class="table-wrapper glass">
+      <table class="mem-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Text</th>
+            <th>Importance</th>
+            <th>Created</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="memTableBody"></tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="memories.js"></script>
+</body>
+</html>

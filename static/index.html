@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Selective Amnesia Chatbot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="top-bar glass">
+      <h1>Selective Amnesia Chatbot</h1>
+      <div class="controls">
+        <label for="userId">User ID:</label>
+        <input id="userId" value="demo-user-1" />
+        <label for="modeSelect">Memory mode:</label>
+        <select id="modeSelect">
+          <option value="normal">Normal</option>
+          <option value="forgetful">Forgetful</option>
+          <option value="anxious">Anxious</option>
+          <option value="archivist">Archivist</option>
+        </select>
+      </div>
+    </header>
+
+    <main class="main-layout">
+      <!-- Chat panel -->
+      <section class="chat-panel glass">
+        <div id="chatWindow" class="chat-window"></div>
+
+        <div class="chat-input-row">
+          <input
+            id="messageInput"
+            type="text"
+            placeholder="Type a message..."
+            autocomplete="off"
+          />
+          <button id="sendBtn">Send</button>
+        </div>
+      </section>
+
+      <!-- Brain view panel -->
+      <section class="brain-panel glass">
+        <h2>Brain View</h2>
+        <svg id="brainSvg"></svg>
+        <div id="brainStats" class="brain-stats">
+          Total memories: 0 | High: 0 | Medium: 0 | Low: 0
+        </div>
+        <button id="openInspectorBtn" class="secondary-btn">
+          Open Memory Inspector
+        </button>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
